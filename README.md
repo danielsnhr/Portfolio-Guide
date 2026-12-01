@@ -26,7 +26,9 @@ Welcome to my portfolio! Here, I document my relevant projects in the data field
 
 ***
 # Data Science 
-| Project Link | Area | Libraries | Project Description |
+
+| Project | Business Objective | Tools & Technologies | Key Deliverable |
 |---|---|---|---|
+|[Canadian Airline Revenue Simulator](https://github.com/danielsnhr/Phase-A-Market-Baseline-Canadian-Airline-Revenue-Simulator-)|Understand how much Canadian travelers are willing to pay at different fare levels, to guide airline pricing and ancillary revenue strategy | Python, simulation, statistical modeling, price elasticity, data visualization | Synthetic market of 10,000 travelers, demand curves for three airline types, and three tested pricing hypotheses |
 
 ***
